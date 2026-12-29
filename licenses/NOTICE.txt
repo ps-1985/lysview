@@ -1,0 +1,30 @@
+Lysview | Personal, noncommercial project
+Experimental. Not affiliated with Volvo, Apple or Google.
+
+Copyright (C) 2026 Zephyre195
+Copyright (C) 2026 aaayd (https://github.com/aaayd): the window, log, H.264, video decoder and drawing code come from
+SensusAuto 0.1.0-beta and SensusMirror 0.2.2-beta (https://github.com/aaayd/SPAppstore-Repo, branch beta).
+60 pictures a second, drawing on arrival and the faster copy: Copyright (C) 2026 nis057489, from CarPlay Core
+(https://github.com/nis057489/Sensus-CarPlay-Core, GNU General Public License version 2).
+
+This program is free software: GNU General Public License version 2, see GPL-2.0.txt. It comes without any warranty.
+Its source code goes with every copy, or is offered where the copy came from.
+
+The map behind the wheel is decoded with the H.264 decoder of FFmpeg 7.1.6 (https://ffmpeg.org), unmodified, by the FFmpeg developers: GNU Lesser General
+Public License 2.1 or later, see "ffmpeg-COPYING.LGPLv2.1". Its source is in auto/third_party/ffmpeg. That this unit can decode a map on its processor, and
+that its graphics system gives out memory for one, was shown by Android Auto+; Lysview.exe has no code of it.
+
+Auto.exe is a separate program: Android Auto+ 3.1.0 by aaayd and contributors, changed in December 2026 to run without its window. GNU General Public
+License version 3, see "GPL-3.0 (Auto.exe).txt" and "Auto.exe third party.md". It includes BearSSL by Thomas Pornin (MIT) and the H.264 decoder of
+FFmpeg 7.1.6 (GNU Lesser General Public License 2.1 or later). Its head unit certificate is the public one of aasdk.
+
+The small runtime and CE build tools are by X119 and OpenIHU contributors: see openihu.txt (MIT).
+Credit to sls13n for Sensus Qt interface research (MIT).
+OpenIHU also showed that CarPlay can fill a Sensus screen, and what size in millimetres it needs.
+
+No vehicle software, CarPlay implementation or Qt libraries are included.
+
+ca.pem is Mozilla's list of certificate authorities, as the Python package certifi has it: Mozilla Public License 2.0, https://mozilla.org/MPL/2.0/.
+How a site is registered with the unit was found by aaayd for SPAppstore.
+JPEG pictures are decoded by stb_image by Sean Barrett and others (public domain, https://github.com/nothings/stb).
+The letters behind the wheel (gauge.png) are drawn with Inter by Rasmus Andersson and others (SIL Open Font License 1.1, https://rsms.me/inter/).

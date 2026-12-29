@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "name": "Lysview 2.0.2 + D05",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000B9",
+      "name": "Lysview",
+      "version": "2.0.2-D05",
+      "versionCode": 15,
+      "summary": "Experimental: 2.0.2 with changes for the green/pink picture after reversing. Wired CarPlay only, no Android Auto. IHU 3.2.",
+      "author": "Armagan Ozturk / Zephyre195",
+      "url": "packages/0x000000B9-2.0.2-D05.vbf",
+      "size": 1946418,
+      "sha256": "761bad407892db764094d9693fc212ce531a426f55178860d61b7a11fcdb446c",
+      "ihu": [
+        "3.2"
+      ],
+      "versions": [
+        {
+          "version": "2.0.2",
+          "versionCode": 13,
+          "url": "packages/0x000000B9-2.0.2.zip",
+          "size": 2415359,
+          "sha256": "338ec07c08c99d28befa5b035ce9f23c5a60661b13efbe0482d6614af27ef286",
+          "ihu": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ]
+}

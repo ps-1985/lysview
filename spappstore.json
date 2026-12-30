@@ -4,6 +4,21 @@
   "discoverable": false,
   "apps": [
     {
+      "id": "0x000000D6",
+      "name": "Fuel",
+      "version": "0.2.0-it",
+      "versionCode": 8,
+      "summary": "Fuel prices around the car, with Italy (MIMIT) and a favourite brand. Changed from Fuel 0.1.4 by nis057489. Not tried in a car yet.",
+      "author": "nis057489 / ps-1985",
+      "url": "packages/0x000000D6-0.2.0-it.zip",
+      "size": 2068249,
+      "sha256": "ed7fb3045c058b86b8e095d7287405f157727cb7c4c7a0bb4158988942e95c97",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ]
+    },
+    {
       "id": "0x000000B9",
       "name": "Lysview",
       "version": "2.0.2-D05",

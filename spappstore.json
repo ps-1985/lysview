@@ -4,6 +4,23 @@
   "discoverable": false,
   "apps": [
     {
+      "id": "0x000000DB",
+      "name": "CarPlay Full",
+      "version": "0.6.16-dd",
+      "versionCode": 36,
+      "summary": "CarPlay in full view, and you choose what the driver display shows: map + ETA, turns too, or the map alone. Changed from CarPlay Full 0.6.16 by nis057489. Not tried in a car yet.",
+      "author": "nis057489 / Zephyre195 / ps-1985",
+      "url": "packages/0x000000DB-0.6.16-dd.zip",
+      "size": 483814,
+      "sha256": "16db9b18af6e7b66e1928a5988408dec69c4eaf48b0e5f39c6986bd9c050991a",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "icon": "images/0x000000DB.png"
+    },
+    {
       "id": "0x000000D6",
       "name": "Fuel",
       "version": "0.2.0-it",

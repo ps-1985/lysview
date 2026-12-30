@@ -1,11 +1,52 @@
 # Lysview 2.0.2 + D05
 
-Repository personale per Homebrew (SPAppstore) su Volvo Sensus **IHU 3.2**. Contiene due versioni di Lysview, non modificate, per passare dall'una all'altra, e [Fuel](#fuel-prezzi-dei-carburanti-in-italia) con i prezzi italiani dei carburanti.
+Repository personale per Homebrew (SPAppstore) su Volvo Sensus **IHU 3.2**. Contiene due versioni di Lysview, non modificate, per passare dall'una all'altra, [CarPlay Full](#carplay-full-cosa-mostra-il-driver-display) con la scelta di cosa mostrare nel driver display, e [Fuel](#fuel-prezzi-dei-carburanti-in-italia) con i prezzi italiani dei carburanti.
 
 | Versione | Autore | Note |
 |---|---|---|
 | **2.0.2** | [Zephyre195](https://github.com/Zephyre195/lysviewv2.0) | Originale, con mappa iPhone nel quadro e Android Auto |
 | **2.0.2-D05** | [Armağan Öztürk](https://github.com/armaganozturk2/lysviewv2.0), dalla 2.0.2 di Zephyre195 | Sperimentale. Gestione video modificata dopo la retromarcia. Solo CarPlay via cavo |
+
+## CarPlay Full: cosa mostra il driver display
+
+CarPlay a tutto schermo, con la mappa dell'iPhone anche nel driver display.
+
+| Versione | Autore | Note |
+|---|---|---|
+| **0.6.16-dd** | [nis057489](https://github.com/nis057489/Sensus_Fullscreen_Carplay), da Lysview di Zephyre195, modificata da ps-1985 | Dalla 0.6.16. **Non ancora provata in auto**. Codice: [app](https://github.com/ps-1985/Sensus_Fullscreen_Carplay/tree/dd) e [motore](https://github.com/ps-1985/Sensus-CarPlay-Core/tree/dd) |
+
+**Differenze dalla 0.6.16 originale**
+
+| | 0.6.16 | 0.6.16-dd |
+|---|---|---|
+| Mappa nel driver display | sempre con ora di arrivo e prossima svolta | si sceglie |
+| Appena installata | mappa, ora di arrivo e svolta | **mappa e ora di arrivo** |
+| Riquadro della svolta | il bordo superiore finisce sotto la sfumatura nera | 24 righe più in basso |
+| Tutto il resto | | uguale |
+
+**Nuova voce nelle impostazioni: What it shows**
+
+Compare sotto **Map on the driver display**, solo quando è su **On**.
+
+| Scelta | Nel driver display |
+|---|---|
+| **Map + ETA** (predefinita) | mappa con il percorso e ora di arrivo. La svolta resta solo sullo schermo centrale |
+| **Map + ETA + turns** | anche la prossima svolta, sopra la mappa |
+| **Map only** | solo mappa e percorso |
+
+| Map + ETA | Map + ETA + turns |
+|---|---|
+| <img src="images/carplay-full/dd-eta.png" alt="Impostazioni con Map + ETA selezionato" width="360"> | <img src="images/carplay-full/dd-turns.png" alt="Impostazioni con Map + ETA + turns selezionato" width="360"> |
+
+Schermate dell'app fatte su PC.
+
+**Per cambiarla**: scollegare l'iPhone, aprire CarPlay Full a tutto schermo, scegliere, ricollegare l'iPhone. La scelta resta salvata.
+
+**Limiti**
+
+* L'app chiede, ma è il navigatore (Google Maps, Mappe, Waze) a disegnare e a decidere. Su altre auto Google Maps senza la svolta ha messo l'ora di arrivo a sinistra e, con poco spazio, ha tolto la distanza.
+* L'altezza della sfumatura è stimata dalla foto di una sola auto. Più in basso di così la svolta non può andare: l'iPhone la sposterebbe in una colonna di lato.
+* **Prende il posto della CarPlay Full originale**, perché ha lo stesso numero. Un aggiornamento dal repository originale rimette quella dell'autore.
 
 ## Fuel: prezzi dei carburanti in Italia
 
@@ -36,7 +77,8 @@ Schermate fatte su PC, con i prezzi reali di Milano del 30 dicembre 2026.
 
 1. Homebrew → **Repositories → Add repository** → `ps-1985/lysview`
 2. **Installed → Lysview → Versions** per scegliere la versione.
-3. **Fuel**: installarla da **Apps**, poi spuntare **Only Agip Eni** sopra la lista per vedere solo quel marchio. Per cambiarlo: **Settings → Favourite brand → Change**.
+3. **CarPlay Full**: prima disinstallare Lysview, perché può funzionare una sola app CarPlay alla volta. Poi installarla da **Apps**, riavviare la centralina senza iPhone, aprirla e solo dopo collegare l'iPhone.
+4. **Fuel**: installarla da **Apps**, poi spuntare **Only Agip Eni** sopra la lista per vedere solo quel marchio. Per cambiarlo: **Settings → Favourite brand → Change**.
 
 Dopo ogni cambio di versione di Lysview riaprirlo e ricollegare l'iPhone.
 
@@ -47,5 +89,7 @@ Software non ufficiale, senza garanzia: può bloccare o danneggiare la centralin
 ## Licenze
 
 Fuel: PolyForm Noncommercial 1.0.0 ([testo](licenses/fuel.txt)), solo uso non commerciale. Derivata da Weather for Sensus di aaayd.
+
+CarPlay Full: GPL 2.0, con FFmpeg sotto LGPL 2.1 ([testo](licenses/LGPL-2.1-FFmpeg.txt), [crediti dell'app](licenses/carplay-full.txt), [crediti del motore](licenses/carplay-core.txt)).
 
 Lysview: GPL 2.0. `Auto.exe` (solo nella 2.0.2): GPL 3.0. Testi e crediti in [licenses](licenses), sorgenti corrispondenti in [sources](sources). Gli strumenti di build nei sorgenti sono di aaayd, PolyForm Noncommercial: niente uso commerciale.

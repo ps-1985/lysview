@@ -1,7 +1,7 @@
 CarPlay Core | Personal, noncommercial project
 Made from Lysview (https://github.com/Lystic317/lysviewv2.0) by way of CarPlay Full (https://github.com/nis057489/Sensus_Fullscreen_Carplay).
 Changed by nis057489 in December 2026: only CarPlay is left, split into a core and an example, with up to 60 pictures a second.
-Changed by ps-1985 on 30 December 2026: dim_show(), and where the next turn is on the driver display.
+Changed by ps-1985 on 30 and 31 December 2026: dim_show(), and where the next turn is on the driver display.
 Experimental. Not affiliated with Volvo or Apple.
 
 Copyright (C) 2026 Zephyre195
@@ -33,6 +33,9 @@ with the H.264 decoder of FFmpeg 7.1.6 (https://ffmpeg.org), unmodified, by the 
 
 How that map gets onto the driver display of an IHU 3.0 (core/display30.c, and the places for it in core/into.c), and that the CarPlay program 08B3C81F has the same places as D9E75D0D, is from
 mazzarin's Stormbreaker 0.1.16. What an iPhone on a wireless adapter does there is from mazzarin's Mjolnir 0.1.33. Both: https://github.com/mazzarin/sensus-apps, under version 2.
+Three corrections were found by dkholode, in Mjolnir 0.1.32: the display's mode is read anew at once (core/graph30.c), waiting pictures use the same places again (core/video.c), and
+a long swipe from outside stays outside (core/touch.c). Two are from Stormbreaker 0.2.0: a draw that ends after the filters were given up (core/graph30.c), and what the car has drawn
+in a borrowed layer (core/display30.c). The same place, under version 2.
 
 The small runtime and CE build tools are by X119 and OpenIHU contributors: see openihu.txt (MIT).
 Credit to sls13n for Sensus Qt interface research (MIT).

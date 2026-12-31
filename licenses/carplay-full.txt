@@ -1,6 +1,6 @@
 CarPlay Full | Personal, noncommercial project
 A changed copy of Lysview (https://github.com/Lystic317/lysviewv2.0), cut down to CarPlay in full view. Changed by nis057489 in December 2026.
-Changed by ps-1985 on 30 December 2026 (0.6.16-dd): what comes with the iPhone's map on the driver display can be chosen, and the next turn is lower there.
+Changed by ps-1985 on 30 and 31 December 2026 (0.8.1-dd): what comes with the iPhone's map on the driver display can be chosen, and the next turn is lower there.
 Experimental. Not affiliated with Volvo or Apple.
 
 Copyright (C) 2026 Zephyre195

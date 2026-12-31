@@ -13,16 +13,28 @@ CarPlay a tutto schermo, con la mappa dell'iPhone anche nel driver display.
 
 | Versione | Autore | Note |
 |---|---|---|
-| **0.6.16-dd** | [nis057489](https://github.com/nis057489/Sensus_Fullscreen_Carplay), da Lysview di Zephyre195, modificata da ps-1985 | Dalla 0.6.16. **Non ancora provata in auto**. Codice: [app](https://github.com/ps-1985/Sensus_Fullscreen_Carplay/tree/dd) e [motore](https://github.com/ps-1985/Sensus-CarPlay-Core/tree/dd) |
+| **0.8.1-dd** | [nis057489](https://github.com/nis057489/Sensus_Fullscreen_Carplay), da Lysview di Zephyre195, modificata da ps-1985 | Dalla 0.8.1. **Non ancora provata in auto**. [Codice di app e motore](sources/carplay-full-0.8.1-dd-source.zip) |
+| **0.6.16-dd** | come sopra | Versione precedente, dalla 0.6.16. **Non ancora provata in auto**. Codice: [app](https://github.com/ps-1985/Sensus_Fullscreen_Carplay/tree/dd) e [motore](https://github.com/ps-1985/Sensus-CarPlay-Core/tree/dd) |
 
-**Differenze dalla 0.6.16 originale**
+> [!WARNING]
+> **La 0.8.1-dd non è stata provata in auto**, solo su PC e in un emulatore. L'autore ha provato la 0.8.1 originale, senza queste modifiche, su una XC40 con IHU 3.2, non su IHU 3.0 e 3.1.
 
-| | 0.6.16 | 0.6.16-dd |
+**Differenze dalla 0.8.1 originale**
+
+| | 0.8.1 | 0.8.1-dd |
 |---|---|---|
 | Mappa nel driver display | sempre con ora di arrivo e prossima svolta | si sceglie |
 | Appena installata | mappa, ora di arrivo e svolta | **mappa e ora di arrivo** |
 | Riquadro della svolta | il bordo superiore finisce sotto la sfumatura nera | 24 righe più in basso |
 | Tutto il resto | | uguale |
+
+**Novità rispetto alla 0.6.16-dd**, tutte dell'autore originale
+
+* **Adattatori wireless**: l'auto dichiara che il secondo schermo è il driver display. Con un Carlinkit Mini Ultra 3 la mappa compare; non tutti gli adattatori la mostrano.
+* **Programma CarPlay `0F5D5C05`** (IHU 3.2): anche qui mappa nel driver display, e dimensione piena dal secondo collegamento in poi. Non ancora provato in auto.
+* **Tocchi**: uno swipe lungo iniziato fuori dall'immagine non muove più CarPlay.
+* **IHU 3.0**: immagine un po' più rapida a comparire e chiusura dell'app più sicura.
+* **Motore riscritto** in parti più chiare, con meno lavoro quando CarPlay non è visibile. Il log dice perché si chiude la connessione della mappa.
 
 **Nuova voce nelle impostazioni: What it shows**
 
@@ -46,6 +58,7 @@ Schermate dell'app fatte su PC.
 
 * L'app chiede, ma è il navigatore (Google Maps, Mappe, Waze) a disegnare e a decidere. Su altre auto Google Maps senza la svolta ha messo l'ora di arrivo a sinistra e, con poco spazio, ha tolto la distanza.
 * L'altezza della sfumatura è stimata dalla foto di una sola auto. Più in basso di così la svolta non può andare: l'iPhone la sposterebbe in una colonna di lato.
+* Con la mappa attiva, all'autore CarPlay si è fermato da solo alcune volte con versioni precedenti, fino a ricollegare l'iPhone. La causa non è nota e può succedere ancora.
 * **Prende il posto della CarPlay Full originale**, perché ha lo stesso numero. Un aggiornamento dal repository originale rimette quella dell'autore.
 
 ## Fuel: prezzi dei carburanti in Italia
@@ -76,7 +89,7 @@ Schermate fatte su PC, con i prezzi reali di Milano del 30 dicembre 2026.
 ## Uso
 
 1. Homebrew → **Repositories → Add repository** → `ps-1985/lysview`
-2. **Installed → Lysview → Versions** per scegliere la versione.
+2. **Installed → Lysview → Versions** per scegliere la versione. Lo stesso per CarPlay Full.
 3. **CarPlay Full**: prima disinstallare Lysview, perché può funzionare una sola app CarPlay alla volta. Poi installarla da **Apps**, riavviare la centralina senza iPhone, aprirla e solo dopo collegare l'iPhone.
 4. **Fuel**: installarla da **Apps**, poi spuntare **Only Agip Eni** sopra la lista per vedere solo quel marchio. Per cambiarlo: **Settings → Favourite brand → Change**.
 
